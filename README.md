@@ -4,14 +4,21 @@
 
 Welcome to my GitHub profile!
 
-I'm an MCA graduate interested in software quality, problem-solving, and building practical projects. I'm currently developing my technical skills and exploring opportunities in Software Testing and Quality Assurance.
+Curious mind. Analytical thinking. Always learning.
+
+I'm an MCA graduate with an academic background in Information Technology and an interest in exploring different areas of the IT industry.
+
+I enjoy working on practical projects, understanding problems, exploring new technologies and continuously improving my technical skills.
+
+My primary interest is Software Testing & Quality Assurance, but I'm also open to opportunities in Data Analytics, IT Consulting, Business Analysis and other non-development IT roles.
 
 ### Technologies & Tools
 
 - **Programming:** Java, Python, JavaScript
 - **Database:** MySQL, MongoDB, SQL
 - **Web:** HTML, CSS, React (Basics)
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub, VS Code, Postman
+- **Cloud:** Azure, AWS (Learning)
 - **Currently Learning:** Manual Testing, Test Case Design, API Testing and Automation Testing
 - 
 
