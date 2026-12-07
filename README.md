@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Sneha Mishra! 👋
 
-<!--
-**SnehaMishraa/SnehaMishraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Graduate | Aspiring QA Engineer | Technology Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an MCA graduate interested in software quality, problem-solving, and building practical projects. I'm currently developing my technical skills and exploring opportunities in Software Testing and Quality Assurance.
+
+### Technologies & Tools
+
+- **Programming:** Java, Python, JavaScript
+- **Database:** MySQL, MongoDB, SQL
+- **Web:** HTML, CSS, React (Basics)
+- **Tools:** Git, GitHub, VS Code
+- **Currently Learning:** Manual Testing, Test Case Design, API Testing and Automation Testing
+- 
+
+### Currently Working On
+
+- Improving my software testing knowledge
+- Practising SQL and programming fundamentals
+- Building practical projects
+- Learning and growing through hands-on experience
+
+###  Let's Connect
+
+I'm always interested in learning, collaborating, and connecting with people in technology.
+
+[GitHub](https://github.com/SnehaMishraa)
